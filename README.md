@@ -23,4 +23,4 @@ I'm here to learn deeply, build consistently, and continuously raise the level o
 
 ## Connect
 
-[LinkedIn]([www.linkedin.com/in/atharvdev](https://www.linkedin.com/in/atharvdev/))
+[LinkedIn](https://www.linkedin.com/in/atharvdev/)
